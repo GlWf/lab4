@@ -1,0 +1,1 @@
+g++ -Wall -std=c++23 1.cpp -o 2
